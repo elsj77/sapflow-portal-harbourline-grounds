@@ -1,0 +1,31 @@
+{
+  "_comment": "Generic tenant portal shell. Everything tenant-specific comes from config.json at build time; nothing about any one tenant is hardcoded here. The page fetches nothing about a customer until portalGate returns allow.",
+  "tenant": {
+    "slug": "harbourline-grounds",
+    "display_name": "Harbourline Grounds",
+    "tagline": "",
+    "logo_url": "https://elsj77.github.io/sapflow-portal-demo-site/logo.png",
+    "primary_color": "#1d4ed8",
+    "accent_color": "#f97316",
+    "support_email": "hello@harbourline-grounds.test",
+    "support_phone": "(555) 018-2245"
+  },
+  "gate": {
+    "url": "https://sincere-sap-flow-pro.base44.app/functions/portalGate",
+    "fail_closed": true,
+    "tenant": "harbourline-grounds",
+    "accept_url": "https://sincere-sap-flow-pro.base44.app/functions/portalAccept",
+    "pay_url": "https://sincere-sap-flow-pro.base44.app/functions/portalPayment",
+    "addon_url": "https://sincere-sap-flow-pro.base44.app/functions/portalAddon",
+    "book_url": "https://sincere-sap-flow-pro.base44.app/functions/portalBook"
+  },
+  "season": "",
+  "portal": {
+    "installments_min_total": 0
+  },
+  "terms": {
+    "url": "",
+    "version": "",
+    "required": false
+  }
+}
